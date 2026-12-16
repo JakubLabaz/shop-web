@@ -1,0 +1,20 @@
+{
+  "name": "shop-web",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "typecheck": "tsc --noEmit",
+    "prepare": "husky"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "husky": "^9.1.7",
+    "lint-staged": "^17.7.0",
+    "prettier": "^3.10.3",
+    "typescript": "^5.0.0"
+  },
+  "lint-staged": {
+    "*.{js,mjs,json,md}": "prettier --write"
+  }
+}
